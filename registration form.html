@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="10.css">
+
+</head>
+
+<body>
+    <main id="main">
+        <div>
+            <h1 style="text-align: center; color: rgb(234, 73, 132);text-decoration:underline;">Registration form</h1>
+            <label>Name : </label>
+            <input type="text" id="name">
+            <div id="nameError" class="error"></div>
+
+            <label>Gender : </label>
+            <div id="radioGroup">
+                 <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female"> Female
+            </div>
+        </div>
+        <div id="genderError" class="error"></div>
+    
+        <label>Country : </label>
+        <select id="country">
+            <option value="">------Country Name ------</option>
+            <option value="India">India</option>
+            <option value="USA">USA</option>
+            <option value="China">China</option>
+            <option value="England">England</option>
+        </select>
+        <div id="countryError" class="error"></div>
+    
+        <label>About you : </label>
+        <textarea rows="2" cols="50" id="about"></textarea>
+        <div id="aboutError" class="error"></div>
+    
+        <br>
+        <input type="checkbox" id="terms">I accept the terms and conditions 
+        <div id="checkBoxError" class="error"></div>
+        <br>
+
+        <button id="submitbtn"> Submit </button>
+        <script src="10.js"></script>
+    </main>
+</body>
+</html>
